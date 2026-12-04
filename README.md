@@ -32,5 +32,6 @@ Chaque dossier contient une fiche complète : contexte du projet, étapes réali
 - [Projets PPE · IT Essentials](https://github.com/dnhj-06/ppe-projects) : postes de travail Windows
 - [Projets Réseau](https://github.com/dnhj-06/projets-reseau) : Cisco IOS dans GNS3
 - [Projets Virtualisation](https://github.com/dnhj-06/projets-virtualisation) : VMware Workstation et ESXi
+- [Projets Web](https://github.com/dnhj-06/projets-web) : HTML, CSS et Webflow
 - [Mon CV et mes contacts](https://dnhj-06.github.io)
 - [← Retour à mon profil](https://github.com/dnhj-06)
